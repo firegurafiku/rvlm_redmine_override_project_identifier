@@ -16,7 +16,7 @@ insert_final_newline = true
 tab_width = 8
 trim_trailing_whitespace = true
 
-[*.rb]
+[*.{erb,js,rb}]
 charset = utf-8
 end_of_line = lf
 indent_size = 2
